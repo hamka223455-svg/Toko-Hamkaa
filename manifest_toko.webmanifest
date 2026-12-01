@@ -1,0 +1,32 @@
+{
+ "name": "TokoCuanWebsite (Toko)",
+ "short_name": "Toko Hamkaa",
+ "description": "Simulasi belanja dan game dengan uang digital fake. Semua palsu, hanya untuk simulasi.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0e0a26",
+ "theme_color": "#d9560a",
+ "lang": "id",
+ "icons": [
+  {
+   "src": "favicon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "favicon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
